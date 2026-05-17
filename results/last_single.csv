@@ -1,0 +1,2 @@
+model,seed,epochs,batch_size,lr,params,best_test_accuracy,final_test_accuracy,train_wall_seconds
+baseline,7,2,128,0.001,373834,0.2890625,0.2890625,1.5851193750277162

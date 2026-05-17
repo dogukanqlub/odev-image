@@ -1,0 +1,14 @@
+{
+  "model": "hybrid",
+  "seed": 42,
+  "epochs": 1,
+  "batch_size": 64,
+  "lr": 0.001,
+  "weight_decay": 0.0005,
+  "params": 373834,
+  "best_test_accuracy": 0.4862,
+  "final_test_accuracy": 0.4862,
+  "final_test_loss": 1.5093034337997437,
+  "train_wall_seconds": 238.94873954204377,
+  "device": "cpu"
+}

@@ -1,0 +1,16 @@
+{
+  "model": "baseline",
+  "seed": 7,
+  "epochs": 2,
+  "batch_size": 128,
+  "lr": 0.001,
+  "weight_decay": 0.0005,
+  "params": 373834,
+  "best_test_accuracy": 0.2890625,
+  "final_test_accuracy": 0.2890625,
+  "final_test_loss": 2.205744743347168,
+  "train_wall_seconds": 1.5851193750277162,
+  "device": "cpu",
+  "max_train_batches": 2,
+  "max_test_batches": 1
+}

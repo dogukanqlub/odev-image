@@ -1,0 +1,16 @@
+{
+  "model": "hybrid",
+  "seed": 1,
+  "epochs": 50,
+  "batch_size": 128,
+  "lr": 0.001,
+  "weight_decay": 0.0005,
+  "params": 373834,
+  "best_test_accuracy": 0.8341,
+  "final_test_accuracy": 0.8341,
+  "final_test_loss": 0.49525992588996887,
+  "train_wall_seconds": 3859.944159665998,
+  "device": "cpu",
+  "max_train_batches": 0,
+  "max_test_batches": 0
+}

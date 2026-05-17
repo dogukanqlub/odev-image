@@ -1,0 +1,16 @@
+{
+  "model": "bnn",
+  "seed": 42,
+  "epochs": 50,
+  "batch_size": 128,
+  "lr": 0.001,
+  "weight_decay": 0.0005,
+  "params": 373834,
+  "best_test_accuracy": 0.7672,
+  "final_test_accuracy": 0.7584,
+  "final_test_loss": 0.6915944890975952,
+  "train_wall_seconds": 6319.008627792005,
+  "device": "cpu",
+  "max_train_batches": 0,
+  "max_test_batches": 0
+}

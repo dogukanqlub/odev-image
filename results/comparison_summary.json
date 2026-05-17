@@ -1,0 +1,37 @@
+{
+  "runs": [
+    {
+      "model": "baseline",
+      "seed": 1,
+      "epochs": 50,
+      "batch_size": 128,
+      "lr": 0.001,
+      "params": 373834,
+      "best_test_accuracy": 0.851,
+      "final_test_accuracy": 0.8485,
+      "train_wall_seconds": 5119.505454792001
+    },
+    {
+      "model": "bnn",
+      "seed": 1,
+      "epochs": 50,
+      "batch_size": 128,
+      "lr": 0.001,
+      "params": 373834,
+      "best_test_accuracy": 0.7765,
+      "final_test_accuracy": 0.7703,
+      "train_wall_seconds": 3862.9270362079997
+    },
+    {
+      "model": "hybrid",
+      "seed": 1,
+      "epochs": 50,
+      "batch_size": 128,
+      "lr": 0.001,
+      "params": 373834,
+      "best_test_accuracy": 0.8341,
+      "final_test_accuracy": 0.8341,
+      "train_wall_seconds": 3859.944159665998
+    }
+  ]
+}
